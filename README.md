@@ -1,2 +1,2 @@
 # NoMoreBedrotting
-A task tracker to make your bedrotting go away.
+rai's small self projects
